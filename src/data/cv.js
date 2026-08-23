@@ -89,7 +89,7 @@ export const academicExperience = [
 
 export const industryExperience = [
   {
-    role: "Project Manager & Digital Marketing Lead",
+    role: "Business Analyst (Product Owner) Project Manager & Digital Marketing Lead",
     org: "gCODE Technologies, Debre Berhan, Ethiopia",
     period: "Jan 2024 — Present",
     bullets: [
@@ -108,7 +108,7 @@ export const projects = [
   {
     name: "Multi-Layer HRM System",
     client: "Amhara Regional Civil Service",
-    role: "Poject Manger",
+    role: "Business Analyst (Product Owner) Poject Manger",
     status: "Deployed",
   },
   {
@@ -121,7 +121,7 @@ export const projects = [
   {
     name: "North Shewa Justice Information Management System",
     client: "Regional Justice Bureau",
-    role: "Project Manager",
+    role: "Business Analyst (Product Owner) Project Manager",
     status: "Deployed (local environment)",
   },
   {
